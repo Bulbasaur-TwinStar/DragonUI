@@ -22,6 +22,6 @@ A sleek, lightweight, Dragonflight-inspired UI overhaul tailored for **TwinStar 
 
 ## 📥 Installation
 
-1. Download **DragonUI-TwinStar.zip** from the [Releases](https://github.com) page.
+1. Download **DragonUI-TwinStar-MoP-5.4.8.zip** from the [Releases](https://github.com) page.
 2. Extract the archive and replace the `DragonUI` and `DragonUI_Options` folders inside `World of Warcraft\Interface\AddOns\`.
 3. **Completely restart your game client.**
