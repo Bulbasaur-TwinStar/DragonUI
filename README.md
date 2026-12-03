@@ -1,5 +1,5 @@
-<img width="4096" height="2160" alt="dragonui_v27_screen_1_new" src="https://github.com/user-attachments/assets/ce7c18ae-6890-4a74-9aa3-f274af60cbf6" />
-<img width="4096" height="2160" alt="dragonui_v27_screen_2" src="https://github.com/user-attachments/assets/f72b96d0-d722-4909-ab47-5fdc9c04708f" />
+<img width="4096" height="2160" alt="1" src="https://github.com/user-attachments/assets/8785eb3a-8f4a-4296-a556-ce1fe74dd8b5" />
+<img width="4096" height="2160" alt="2" src="https://github.com/user-attachments/assets/e80ff52d-2961-44fc-af89-244c46192c9c" />
 <img width="4096" height="2160" alt="3" src="https://github.com/user-attachments/assets/9f6208b9-833e-4f65-b33c-1b326ae2c52d" />
 
 # 🐉 DragonUI v2.8 – TwinStar Edition (MoP 5.4.8 | Helios / Persés)
