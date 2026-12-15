@@ -1,0 +1,1 @@
+-- Disabled: use native Blizzard CompactRaidFrameManager

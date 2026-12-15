@@ -1,0 +1,14 @@
+<Bindings>
+    <Binding name="DRAGONUI_DM_TOGGLE" header="DRAGONUI">
+        if DragonUI and DragonUI.DamageMeter then
+            local c = DragonUI.DamageMeter.GetCfg()
+            c.enabled = not c.enabled
+            DragonUI.DamageMeter.RefreshUI()
+        end
+    </Binding>
+    <Binding name="DRAGONUI_DM_RESET">
+        if DragonUI and DragonUI.DamageMeter then
+            DragonUI.DamageMeter.AskResetConfirm("Are you sure you want to reset all Damage Meter data?")
+        end
+    </Binding>
+</Bindings>
