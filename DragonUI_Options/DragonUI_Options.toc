@@ -1,7 +1,7 @@
 ## Interface: 50400
 ## Title: |cff1784d1DragonUI|r |cffff8000MoP|r |cffffffffOptions|r
 ## Notes: |cffcaf7faConfiguration UI for DragonUI MoP|r
-## Version: 2.8-mop
+## Version: 2.9-mop
 ## Author: EncarnacionDev
 ## LoadOnDemand: 1
 ## Dependencies: DragonUI

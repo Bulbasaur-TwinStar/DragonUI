@@ -1,7 +1,7 @@
 ## Interface: 50400
 ## Title: |cff1784d1DragonUI|r |cffff8000MoP|r |cff00ff00(TwinStar Edition)|r
 ## Notes: |cffcaf7faDragonflight-style UI pro TwinStar.cz (patch 5.4.8) – upravená verze s FPS/AddOn info, samostatným LFG okem a opravou Lua chyb.|r
-## Version: 2.8
+## Version: 2.9
 ## Author: EncarnacionDev (Modified by Bulbasaur of Twin)
 ## SavedVariables: DragonUIMoPDB, CustomLFGEyePos
 ## OptionalDeps: Blizzard_TimeManager

@@ -23,4 +23,5 @@
 	
 	<!-- Options are now in DragonUI_Options addon (loaded on demand) -->
     <Script file="modules\raidmanager.lua"/>
+	<Script file="modules\petbattle.lua"/>
 </Ui>

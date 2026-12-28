@@ -153,7 +153,7 @@ local function CreatePanel()
     local titleText = titleBar:CreateFontString(nil, "OVERLAY")
     SetSafeFont(titleText, 15, "OUTLINE")
     titleText:SetPoint("LEFT", 12, 0)
-    titleText:SetText("|cff2dd4bf" .. LO["DragonUI"] .. "|r |cffff8c42v2.8|r |cffffd100TwinStar|r |cff38bdf8Edition|r")
+    titleText:SetText("|cff2dd4bf" .. LO["DragonUI"] .. "|r |cffff8c42v2.9|r |cffffd100TwinStar|r |cff38bdf8Edition|r")
 
     -- Editor Mode button (in title bar) - styled pill button with neon green border
     local editorBtn = CreateFrame("Button", nil, titleBar)

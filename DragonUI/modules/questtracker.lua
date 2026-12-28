@@ -212,7 +212,7 @@ local function EnsureWatchFrameScroll()
     if not watchScrollFrame then
         watchScrollFrame = CreateFrame("ScrollFrame", "DragonUI_WatchScrollFrame", WatchFrame)
         watchScrollFrame:SetPoint("TOPLEFT", WatchFrameHeader, "BOTTOMLEFT", 0, -15)
-        watchScrollFrame:SetSize(viewW, viewH)
+        watchScrollFrame:SetSize(viewW + 34, viewH)
         watchScrollFrame:EnableMouseWheel(true)
 
         WatchFrameLines:SetParent(watchScrollFrame)
@@ -241,7 +241,7 @@ local function EnsureWatchFrameScroll()
     else
         watchScrollFrame:ClearAllPoints()
         watchScrollFrame:SetPoint("TOPLEFT", WatchFrameHeader, "BOTTOMLEFT", 0, -15)
-        watchScrollFrame:SetSize(viewW, viewH)
+        watchScrollFrame:SetSize(viewW + 34, viewH)
         WatchFrameLines:SetWidth(viewW)
     end
 

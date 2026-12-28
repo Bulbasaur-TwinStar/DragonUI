@@ -372,7 +372,7 @@ local function BuildGeneralTab(scroll)
     -- ====================================================================
     local about = C:AddSection(scroll, LO["About"])
 
-    C:AddLabel(about, "|cff2dd4bf" .. LO["DragonUI"] .. "|r |cffff8c42v2.8|r - |cffffd100TwinStar|r |cff38bdf8Edition|r |cffcccccc(Helios / Persés - MoP 5.4.8)|r")
+    C:AddLabel(about, "|cff2dd4bf" .. LO["DragonUI"] .. "|r |cffff8c42v2.9|r - |cffffd100TwinStar|r |cff38bdf8Edition|r |cffcccccc(Helios / Persés - MoP 5.4.8)|r")
     C:AddSpacer(about)
     C:AddDescription(about, LO["Bringing the retail WoW look to 5.4.8, inspired by Dragonflight UI."])
     C:AddSpacer(about)
@@ -387,7 +387,7 @@ local function BuildGeneralTab(scroll)
     C:AddDescription(about, "|cff00ff00Exclusive release for the TwinStar WoW Community.|r")
     C:AddSpacer(about)
     C:AddDescription(about, "|cffffd100" .. LO["GitHub (select and Ctrl+C to copy):"] .. "|r")
-    C:AddCopyableText(about, "https://github.com/Bulbasaur-TwinStar/DragonUI/releases/tag/v2.8")
+    C:AddCopyableText(about, "https://github.com/Bulbasaur-TwinStar/DragonUI/releases/tag/v2.9")
 
     C:AddSpacer(scroll)
 

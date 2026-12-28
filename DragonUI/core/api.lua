@@ -11,7 +11,7 @@ local addon = select(2, ...)
 local L = addon.L
 
 addon.DB_SCHEMA_VERSION = 10
-addon.RELEASE_VERSION = GetAddOnMetadata("DragonUI", "Version") or "2.8"
+addon.RELEASE_VERSION = GetAddOnMetadata("DragonUI", "Version") or "2.9"
 
 -- ============================================================================
 -- MoP 5.4.8 API COMPATIBILITY HELPERS
