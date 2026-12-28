@@ -2,7 +2,7 @@
 <img width="4096" height="2160" alt="2" src="https://github.com/user-attachments/assets/e80ff52d-2961-44fc-af89-244c46192c9c" />
 <img width="4096" height="2160" alt="3" src="https://github.com/user-attachments/assets/9f6208b9-833e-4f65-b33c-1b326ae2c52d" />
 
-# 🐉 DragonUI v2.8 – TwinStar Edition (MoP 5.4.8 | Helios / Persés)
+# 🐉 DragonUI v2.9 – TwinStar Edition (MoP 5.4.8 | Helios / Persés)
 
 A sleek, lightweight, Dragonflight-inspired UI overhaul tailored for **TwinStar WoW — Mists of Pandaria 5.4.8 (Helios & Persés)**. Originally backported from 3.3.5a by EncarnacionDev, and thoroughly fixed, polished, and optimized for MoP by **Bulbasaur**.
 
@@ -22,6 +22,6 @@ A sleek, lightweight, Dragonflight-inspired UI overhaul tailored for **TwinStar 
 
 ## 📥 Installation
 
-1. Download **DragonUI-TwinStar-MoP-5.4.8.zip** from the [Releases](https://github.com/Bulbasaur-TwinStar/DragonUI/releases/tag/v2.8) page.
+1. Download **DragonUI-v2.9.zip** from the [Releases](https://github.com/Bulbasaur-TwinStar/DragonUI/releases/tag/v2.9) page.
 2. Extract the archive and replace the `DragonUI` and `DragonUI_Options` folders inside `World of Warcraft\Interface\AddOns\`.
 3. **Completely restart your game client.**
